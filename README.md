@@ -17,7 +17,7 @@ Bot musical Discord en Python (`MusicBot.py`) fonctionnant en local ou sur serve
 * **Runtime JavaScript** (ex. **Deno**) pour la résolution des challenges JS YouTube par `yt-dlp`
 * Dépendances Python (`requirements.txt`) :
   * `discord.py[voice]`
-  * `davey>=0.1.0,<0.2.0`  `  Vraiment important pour être à jour. Si le son ne semble pas marcher c'est que la version n'est pas bonne.    `
+  * `davey>=0.1.0,<0.2.0`  `Vraiment important pour être à jour. Si le son ne semble pas marcher c'est que la version n'est pas bonne.`
   * `yt-dlp[default]`
   * `PyNaCl`
   * `python-dotenv`
