@@ -93,5 +93,7 @@ Une fois l'environnement virtuel activé et configuré, lance le bot avec :
 * **Hébergement** : Si vous décider d'héberger le bot, la plus part des sites d'hébergements gratuit sont flag par YouTube et ne vous permettrons pas d'utiliser cette méthode (https://github.com/yt-dlp/yt-dlp).
 
 **Methode N°1** : Héberger en local sur votre PC ou sur un server personnel.
+
 **Methode N°2** : Vous pouvez utiliser Soundcloud pour lire des sons mais : de nombreuses musiques officiels n'y sont pas présentes.
+
 **Methode N°3** : Essayer les alternatives préscrites sur le GitHub de yt-dlp (Presque impossible à faire fonctionner) : https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies
