@@ -1,6 +1,6 @@
 # PegasiBot (Discord Music Bot)
 
-Bot musical Discord en Python (`discord.py`) fonctionnant en local ou sur serveur dédié, avec lecture audio via pipe `yt-dlp` -> `FFmpegPCMAudio`, embeds Discord, boutons de contrôle et extraction des pistes/playlists Spotify **sans API Spotify**.
+Bot musical Discord en Python (`MusicBot.py`) fonctionnant en local ou sur serveur dédié, avec lecture audio via pipe `yt-dlp` -> `FFmpegPCMAudio`, embeds Discord, boutons de contrôle et extraction des pistes/playlists Spotify **sans API Spotify**.
 
 ## Fonctionnalités
 
@@ -17,7 +17,7 @@ Bot musical Discord en Python (`discord.py`) fonctionnant en local ou sur serveu
 * **Runtime JavaScript** (ex. **Deno**) pour la résolution des challenges JS YouTube par `yt-dlp`
 * Dépendances Python (`requirements.txt`) :
   * `discord.py[voice]`
-  * `davey>=0.1.0,<0.2.0`
+  * `davey>=0.1.0,<0.2.0`  `  Vraiment important pour être à jour. Si le son ne semble pas marcher c'est que la version n'est pas bonne.    `
   * `yt-dlp[default]`
   * `PyNaCl`
   * `python-dotenv`
