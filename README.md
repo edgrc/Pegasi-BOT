@@ -88,3 +88,9 @@ Une fois l'environnement virtuel activé et configuré, lance le bot avec :
 * **Playlists Spotify restreintes** : Les playlists privées ou générées dynamiquement côté client (comme les *Daily Mix* ou *Radar des sorties*) n'exposent pas leurs pistes dans `__NEXT_DATA__` et ne peuvent pas être extraites sans API officielle.
 * **Latence au démarrage d'une piste** : Le lancement d'un sous-processus `yt-dlp` à chaque nouveau morceau introduit un léger délai avant le début du son (particulièrement en hébergement local). Tu peux ajuster `PREBUFFER_SECONDS` dans `MusicBot.py` pour trouver le meilleur équilibre entre réactivité et stabilité.
 * **Absence de son en vocal** : Vérifie que `FFmpeg` est bien reconnu dans ton terminal (`ffmpeg -version`) et que la version de `davey` est bien comprise entre `0.1.0` et `0.2.0`.
+
+  
+* **Hébergement** : Si vous décider d'héberger le bot, la plus part des sites d'hébergements gratuit sont flag par YouTube et ne vous permettrons pas d'utiliser cette méthode (https://github.com/yt-dlp/yt-dlp).
+* **Methode N°1** : Héberger en local sur votre PC ou sur un server personnel.
+* **Methode N°2** : Vous pouvez utiliser Soundcloud pour lire des sons mais : de nombreuses musiques officiels n'y sont pas présentes.
+* **Methode N°3** : Essayer les alternatives préscrites sur le GitHub de yt-dlp (Presque impossible à faire fonctionner) : https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies
